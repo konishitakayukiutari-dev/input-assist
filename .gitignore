@@ -1,0 +1,34 @@
+# Python / editor
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+
+# Build products (publish reviewed binaries through Releases)
+build/
+buildspec/
+build-wheels/
+dist/
+*.spec
+*.exe
+*.zip
+
+# User data, backups, credentials and logs
+templates.json
+*.iapack
+*.iaenc
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.log
+*.tmp
+.env
+.env.*
+credentials*.json
+token*.json
+data/
+backups/
